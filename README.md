@@ -10,15 +10,15 @@ Repositori ini disusun khusus untuk **Penilaian Kemajuan 2 (P2)** agar dosen pem
 - **Pembaruan utama sejak P1 → P2:**
   1. Penyusunan lengkap **Bab 5 (Implementasi)**, **Bab 6 (Hasil dan Pembahasan)**, dan **Bab 7 (Penutup)**.
   2. Penyelarasan Rumusan Masalah 1 menggunakan istilah *evaluasi* sesuai arahan bimbingan.
-  3. Restrukturisasi Bab 6 agar memetakan langsung ke **RM 1 (Subbab 6.1)**, **RM 2 (Subbab 6.2)**, serta **Sintesis dan Pembahasan (Subbab 6.3)** yang memuat tabel perbandingan langsung keunggulan dan kelemahan Regresi Logistik Multinomial vs XGBoost (Tabel 6.14).
+  3. Restrukturisasi Bab 6 agar memetakan langsung ke **RM 1 (Subbab 6.1)**, **RM 2 (Subbab 6.2)**, serta **Sintesis dan Pembahasan (Subbab 6.3)** yang memuat tabel perbandingan langsung keunggulan dan kelemahan Regresi Logistik Multinomial vs XGBoost (Tabel 6.13) beserta tabel *hyperparameter* terpilih sebagai bukti penyesuaian kapasitas model (Tabel 6.14).
   4. Penulisan eksplisit ambang $0{,}5\sigma_{t,24}$, $0{,}25\sigma_{t,24}$, dan $1{,}0\sigma_{t,24}$ pada seluruh teks, tabel, dan gambar, beserta penjelasan pembanding kelas mayoritas dan kolom `HOLD (%)`.
-  5. Penyempurnaan alur dan keterbacaan Bab 5–6 sesuai catatan bimbingan pembimbing kedua (penghapusan istilah *stempel waktu*, jembatan Tabel 6.2–6.4, penempatan dan penjelasan Gambar 6.1, tujuan *confusion matrix* dan kesimetrisan Tabel 6.5–6.6, kaitan *hyperparameter* dan pengujian sensitivitas ke rumusan masalah, definisi eksplisit kolom selisih dan `Periode naik` pada Tabel 6.8–6.13, penyederhanaan bahasa perbandingan model, serta penghapusan subbab perbandingan penelitian terdahulu di Bab 6).
+  5. Penyempurnaan alur dan keterbacaan Bab 5–6 sesuai catatan bimbingan pembimbing kedua (penghapusan istilah *stempel waktu*, jembatan Tabel 6.2–6.4, penempatan dan penjelasan Gambar 6.1, tujuan *confusion matrix* dan kesimetrisan Tabel 6.5–6.6, pemindahan tabel *hyperparameter* terpilih ke Subbab 6.3.1 sehingga Subbab 6.1 fokus penuh pada RM 1, kaitan pengujian sensitivitas ke RM 2, definisi eksplisit kolom selisih dan `Periode naik` pada Tabel 6.7–6.12, penyederhanaan bahasa Bab 6.3.1, serta penghapusan subbab perbandingan penelitian terdahulu di Bab 6).
 
 ## Struktur Repositori
 
 | Folder | Isi Utama | Tautan |
 |---|---|---|
-| `01_Naskah_Skripsi/` | Draf lengkap naskah skripsi **Bab 1–7** format resmi FILKOM UB (86 halaman, terbaru 17 Desember 2026) | [`Skripsi_Bab1-7_draf_2026-12-17.pdf`](01_Naskah_Skripsi/Skripsi_Bab1-7_draf_2026-12-17.pdf) |
+| `01_Naskah_Skripsi/` | Draf lengkap naskah skripsi **Bab 1–7** format resmi FILKOM UB (86 halaman, terbaru 18 Desember 2026) | [`Skripsi_Bab1-7_draf_2026-12-18.pdf`](01_Naskah_Skripsi/Skripsi_Bab1-7_draf_2026-12-18.pdf) |
 | `02_Koding/` | Tujuh notebook penelitian (`01`–`07`), konfigurasi protokol, data input, dan 5 tabel CSV hasil penelitian | [`02_Koding/README.md`](02_Koding/README.md) · [`02_Koding/hasil/README.md`](02_Koding/hasil/README.md) |
 | `03_Perhitungan_Manual/` | Workbook Excel berumus aktif (8 tab), panduan langkah demi langkah, dan data sintetis | [`Panduan_Perhitungan_Manual.md`](03_Perhitungan_Manual/Panduan_Perhitungan_Manual.md) · [`Perhitungan_Manual_Skripsi.xlsx`](03_Perhitungan_Manual/Perhitungan_Manual_Skripsi.xlsx) |
 
